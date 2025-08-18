@@ -1,4 +1,4 @@
-# Data Pipeline Project (Happiness Index Dataset) Created by Macy Stephens
+# Happiness Data Pipeline Project Created by Macy Stephens
 
 ## 📁 Project Structure
 ```
