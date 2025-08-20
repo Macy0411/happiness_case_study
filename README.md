@@ -1,5 +1,7 @@
 # Happiness Data Pipeline Project Created by Macy Stephens
 
+   End-to-end data pipeline: ingestion → transformation → quality checks → storage (SQLite) → API access
+
 ## 📁 Project Structure
 ```
 data-pipeline-project/
